@@ -14,7 +14,7 @@ Bicycle retail dataset (Sprocket Central, KPMG virtual internship data) with 3 t
 - `CustomerAddress`: about 4,000 customers (state, postcode)
 
 ## Approach
-1. **Cleaning:** fixed inconsistent text (for example product size/class case), types and blanks.
+1. **Cleaning:** removed 375 cancelled orders, fixed gender typos, replaced "n/a" industries and blank job titles with "Unknown", fixed spelling errors, standardised state names, and removed a corrupted column.
 2. **Master table:** merged the 3 tables into one table of **19,625 orders** using **XLOOKUP** with **IFNA** for missing matches; added Profit, Transaction Month and Age Group columns.
 3. **Q&A sheet:** answered key business questions with formulas (SUMIFS, COUNTIFS, AVERAGEIFS).
 4. **PivotTables and charts:** revenue by state, brand, wealth segment, gender, age group, job industry and month.
@@ -29,6 +29,7 @@ Bicycle retail dataset (Sprocket Central, KPMG virtual internship data) with 3 t
 | Total revenue | **$21.74M** |
 | Total profit | **$10.83M** |
 | Orders | **19,625** from **3,493 customers** |
+| Average order value | **\$1,108** |
 | New South Wales share of revenue | **53%** ($11.53M) |
 | Customers with more than 5 purchases | **1,719 (49%)** |
 | WeareA2B vs Norco margin | **66% vs 33%** |
